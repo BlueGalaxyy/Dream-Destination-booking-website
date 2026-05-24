@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>𝓓𝓻𝓮𝓪𝓶 𝓓𝓮𝓼𝓽𝓲𝓷𝓪𝓽𝓲𝓸𝓷 Hotel Booking Website</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    
+<link rel="stylesheet" href="/newstyle.css">
+<link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="nav__header">
+          <div class="nav__logo">
+            <a href="#">𝓓𝓻𝓮𝓪𝓶 𝓓𝓮𝓼𝓽𝓲𝓷𝓪𝓽𝓲𝓸𝓷</a>
+          </div>
+          <!-- menu button create -->
+          <div class="nav__menu__btn" id="menu-btn">
+            <i class="ri-menu-3-line"></i>
+          </div>
+        </div>
+            <!-- list suru -->
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#hotel">HOTELS</a></li>
+          <li><a href="#property">PROPERTIES</a></li>
+          <li><a href="#blog">BLOGS</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+          <li><a href="#login">LOGIN</a></li>
+          <li><button class="theme-btn" onclick="changeTheme()">Dark Mode</button></li>
+        </ul>
+      </nav>
+<!-- home er intro screen lekha -->
+      <div class="section__container header__container" id="home">
+        <h1>Book the best hotels and resorts in Bangladesh's top tourist destinations</h1>
+        <div class="header__content">
+
+ 
+          <p class="section__description">
+           Book the best hotels and resorts in Bangladesh's most beautiful tourist
+            destinations and make every journey unforgettable. At Dream Destination, 
+            we bring you a collection of premium stays located in the heart of the 
+            country's top travel spots. From the scenic hills of Bandarban to the 
+            relaxing beaches of Cox's Bazar and the peaceful tea gardens of Sylhet, 
+            our hotels and resorts are designed to offer exceptional hospitality, 
+            modern comfort, elegant surroundings and unforgettable travel experiences.
+          </p>
+          <div class="header__btns">
+            <a href="#hotel" class="btn">Explore Hotels</a>
+            <button class="btn">Login</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="hotel" id="hotel">
+      <div class="section__container hotel__container">
+        <h2 class="section__header">Most booked hotels in Bangladesh in past few months</h2>
+        <div class="hotel__grid">
+          <div class="hotel__card">
+            <div class="hotel__image">
+              <div class="hotel__rating">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <img src="assets/hotel-1.jpg" alt="hotel" />
+            </div>
+            <h4>Hotel NoorJahan Grand</h4>
+            <h5>Hotel in Syhlet</h5>
+            <p>7,500 taka<span>/night</span></p>
+          </div>
+          <div class="hotel__card">
+            <div class="hotel__image">
+              <div class="hotel__rating">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <img src="assets/hotel-2.jpg" alt="hotel" />
+            </div>
+            <h4>Grand Palace Hotel & Resort Dhaka</h4>
+            <h5>Hotel in Dhaka</h5>
+            <p>9,500 taka<span>/night</span></p>
+          </div>
+          <div class="hotel__card">
+            <div class="hotel__image">
+              <div class="hotel__rating">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <img src="assets/hotel-3.jpeg" alt="hotel" />
+            </div>
+            <h4>Royal Blue Bay Hotel & Resort</h4>
+            <h5>Hotel in Cox's Bazar</h5>
+            <p>10,500 taka<span>/night</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- ------- step cards er jonno---------- -->
+    <section class="section__container steps__container">
+      <h2 class="section__header">Three easy steps</h2>
+      <div class="steps__grid">
+        <div class="steps__card">
+          <img src="assets/steps-1.jpeg" alt="steps" />
+          <h4>See it all</h4>
+          <p class="section__description">
+            Explore top-rated hotels and resorts in Bangladesh's most beautiful tourist destinations.
+          </p>
+        </div>
+        <div class="steps__card">
+          <img src="assets/steps-2.jpeg" alt="steps" />
+          <h4>Compare right here</h4>
+          <p class="section__description">
+            Easily compare prices, amenities, and locations all in one place.
+          </p>
+        </div>
+        <div class="steps__card">
+          <img src="assets/step-3.jpeg" alt="steps" />
+          <h4>Get exclusive rates</h4>
+          <p class="section__description">
+            Book with us and unlock special deals you won't find anywhere else.
+          </p>
+        </div>
+      </div>
+    </section>
+
+<!-------------- inspiration card---------- -->
+
+    <section class="inspiration">
+      <h2 class="section__header">Need Inspiration?</h2>
+      <p class="section__description">
+        View our hand-picked hotel destinations
+      </p>
+      <div class="inspiration__wrapper">
+        <div class="inspiration__card">
+          <img src="assets/inspiration-1.jpeg" alt="inspiration" />
+          <h4>Cox's Bazar</h4>
+          <p>Chattogram</p>
+        </div>
+        <div class="inspiration__card">
+          <img src="assets/inspiration-2.jpeg" alt="inspiration" />
+          <h4>Bandarban</h4>
+          <p>Chattogram</p>
+        </div>
+        <div class="inspiration__card">
+          <img src="assets/inspiration-3.jpeg" alt="inspiration" />
+          <h4>Rangamati</h4>
+          <p>Chattogram</p>
+        </div>
+        <div class="inspiration__card">
+          <img src="assets/inspiration-4.jpeg" alt="inspiration" />
+          <h4>Baolia</h4>
+          <p>Rajshahi</p>
+        </div>
+        <div class="inspiration__card">
+          <img src="assets/inspiration-5.jpeg" alt="inspiration" />
+          <h4>Jaflong</h4>
+          <p>Syhlet</p>
+        </div>
+        <div class="inspiration__card">
+          <img src="assets/inspiration-6.jpeg" alt="inspiration" />
+          <h4>Sundarban</h4>
+          <p>Khulna</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="property" id="property">
+      <div class="section__container property__container">
+        <h2 class="section__header">Stay at out top unique properties</h2>
+        <p class="section__description">
+         From luxury resorts and beach hotels to hill retreats and eco cottages, we have it all.
+        </p>
+        <div class="property__grid">
+          <div class="property__card">
+            <img src="assets/property-1.jpeg" alt="property" />
+            <div class="property__card__content">
+              <h4>Ocean Paradise Hotel & Resort</h4>
+              <p>Cox's Bazar</p>
+              <h5><span>9.0</span> 320 Reviews</h5>
+            </div>
+          </div>
+          <div class="property__card">
+            <img src="assets/property-2.jpeg" alt="property" />
+            <div class="property__card__content">
+              <h4>Rose View Hotel</h4>
+              <p>Sylhet</p>
+              <h5><span>9.6</span> 608 Reviews</h5>
+            </div>
+          </div>
+          <div class="property__card">
+            <img src="assets/property-3.jpeg" alt="property" />
+            <div class="property__card__content">
+              <h4>Nilgiri Resort</h4>
+              <p>Bandarban</p>
+              <h5><span>8.9</span> 667 Reviews</h5>
+            </div>
+          </div>
+          <div class="property__card">
+            <img src="assets/property-4.jpeg" alt="property" />
+            <div class="property__card__content">
+              <h4>Megh Machang Eco Cottage</h4>
+              <p>Sajek</p>
+              <h5><span>8.5</span> 530 Reviews</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- ---------trip section ------------->
+    <section class="section__container trip__container" id="trip">
+      <h2 class="section__header">Get inspiration for your next trip</h2>
+      <div class="trip__grid">
+        <div class="trip__card">
+          <img src="assets/trip-1.jpeg" alt="trip" />
+          <h4>Top 10 Luxury Stays with Dream Destination</h4>
+          <p>Mar 27, 2026</p>
+        </div>
+        <div class="trip__card">
+          <img src="assets/trip-2.jpeg" alt="trip" />
+          <h4>Inside Our Most Booked Dream Destination Hotels</h4>
+          <p>Apr 15, 2024</p>
+        </div>
+        <div class="trip__card">
+          <img src="assets/trip-3.jpeg" alt="trip" />
+          <h4>Most Booked Dream Destination Hotels Revealed</h4>
+          <p>Dec 09, 2025</p>
+        </div>
+        <div class="trip__card">
+          <img src="assets/trip-4.jpeg" alt="trip" />
+          <h4>How to Choose the Perfect Hotel for Your Vacation</h4>
+          <p>Feb 18, 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="discount" id="contact">
+      <div class="section__container">
+        <div class="discount__container">
+          <div class="discount__content">
+            <h2 class="section__header">Get instant discounts</h2>
+            <p class="section__description">
+              Join the Dream Destination community today and enjoy exclusive deals
+               every time you book your perfect hotel or resort across Bangladesh's 
+               top tourist destinations.
+
+            </p>
+          </div>
+          <!-- ------------sign in pg e neyar button--------- -->
+          <div class="discount__btns">
+            <button class="btn">Register</button>
+            <button class="btn">Sign In</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer" id="offer">
+      <h1 class="heading">Special <span>UP TO 15% OFF </span></h1>
+      <p class="offer-text"><b>Enjoy comfort, luxury and exclusive discounts on your next booking.</b></p>
+<!-- -----------------timer--------- -->
+      <div id="countdown" class="countdown">
+        <div class="time-box"><span id="days">00</span><p>Days</p></div>
+        <div class="time-box"><span id="hours">00</span><p>Hours</p></div>
+        <div class="time-box"><span id="minutes">00</span><p>Mins</p></div>
+        <div class="time-box"><span id="seconds">00</span><p>Secs</p></div>
+      </div>
+      <p class="offer-end">Offer ends on 30 May 2026, 12:00 AM</p>
+    </section>
+    
+<!-- --------------------footer--------------------------- -->
+    <footer>
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <a href="#" class="footer__logo">Dream Destination</a>
+        </div>
+        <div class="footer__col">
+          <ul class="footer__col-links">
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Privacy Settings</a></li>
+            <li><a href="#">Log In</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <ul class="footer__col-links">
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Services</a></li>
+            <li><a href="#">Company Details</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <ul class="footer__col-links">
+            <li><a href="#">Explore</a></li>
+            <li><a href="#">Category</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Trips</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bar">
+        Copyright © 2026 Dream Destination. All rights reserved.
+      </div>
+    </footer>
+
+    <div id="authOverlay" class="auth-overlay">
+      <div class="auth-modal">
+        <button class="auth-modal__close" id="authClose">&#10005;</button>
+
+        <div class="auth-left">
+          <img src="assets/travel.jpeg" alt="travel" />
+          <div class="auth-left__overlay">
+            <h1>𝓓𝓻𝓮𝓪𝓶 𝓓𝓮𝓼𝓽𝓲𝓷𝓪𝓽𝓲𝓸𝓷</h1>
+            <p>Where every journey becomes a beautiful memory and every stay feels like a DREAM</p>
+          </div>
+        </div>
+
+        <div class="auth-right">
+          <img src="assets/plane.png" class="auth-plane" alt="plane icon" />
+
+          <div class="auth-form active" id="modalLoginForm">
+            <h2 class="auth-form__title">Welcome</h2>
+            <p class="auth-form__sub">Login with Email</p>
+
+            <div class="auth-input">
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" placeholder="Email" />
+            </div>
+            <div class="auth-input">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" placeholder="Password" />
+            </div>
+
+            <a href="#" class="auth-forgot">Forgot your password?</a>
+            <button class="auth-btn">LOGIN</button>
+
+            <div class="auth-or">OR</div>
+
+            <div class="auth-social">
+              <div><i class="fa-brands fa-google"></i></div>
+              <div><i class="fa-brands fa-facebook-f"></i></div>
+              <div><i class="fa-brands fa-apple"></i></div>
+            </div>
+
+            <p class="auth-switch">
+              Don't have account?
+              <span id="showRegister">Register Now</span>
+            </p>
+          </div>
+
+          <div class="auth-form" id="modalRegisterForm">
+            <h2 class="auth-form__title">Welcome</h2>
+            <p class="auth-form__sub">Create New Account</p>
+
+            <div class="auth-input">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" placeholder="Full Name" />
+            </div>
+            <div class="auth-input">
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" placeholder="Email" />
+            </div>
+            <div class="auth-input">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" placeholder="Password" />
+            </div>
+
+            <button class="auth-btn">SIGN UP</button>
+
+            <p class="auth-switch" style="margin-top: 20px;">
+              Already have account?
+              <span id="showLogin">Login Now</span>
+            </p>
+          </div>
+
+          <img src="assets/tajmahal.png" class="auth-taj" alt="taj" />
+          <img src="assets/building.png" class="auth-building" alt="building" />
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
